@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Приглашение на каток</title>
+<style>
+body{margin:0;min-height:100vh;overflow:hidden;display:flex;align-items:center;
+justify-content:center;background:linear-gradient(#0b1e3a,#1d4e89);color:#fff;
+font-family:sans-serif;text-align:center;padding:0 20px}
+h1{font-size:2.2em}
+p{font-size:1.2em}
+.snow{position:fixed;top:-30px;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh)}}
+</style>
+</head>
+<body>
+<div>
+<h1>🎄 Алиса, с Новым 2027 годом! 🎄</h1>
+<p>Приглашаю тебя на каток ⛸️</p>
+<p>Коньки, огоньки и горячий шоколад ☕✨</p>
+</div>
+<script>
+for(let i=0;i<40;i++){
+const s=document.createElement("div");
+s.className="snow";
+s.textContent="❄";
+s.style.left=Math.random()*100+"vw";
+s.style.animationDuration=4+Math.random()*6+"s";
+s.style.animationDelay=Math.random()*5+"s";
+document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
